@@ -1,0 +1,11 @@
+.env
+.venv/
+.pytest_cache/
+__pycache__/
+*.pyc
+.DS_Store
+artifacts/orders/
+
+# Keep the student lab package lean
+solution/
+solutions/
